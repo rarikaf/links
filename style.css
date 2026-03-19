@@ -24,9 +24,9 @@ body {
     border: 1px solid black;
 }
 
-.continer <img {
-    max-width: 10em;
-    width: 10em;
-    height:10em;
+.continer > img {
+    max-width: 20em;
+    width: 20em;
+    height:20em;
     border-radius:50%;
 }
